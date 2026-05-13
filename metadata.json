@@ -1,0 +1,12 @@
+{
+  "name": "PixelFix AI",
+  "description": "Professional product photo editing with AI instructions and instant background removal.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Image Editing",
+    "Background Removal",
+    "AI Instructions"
+  ]
+}
